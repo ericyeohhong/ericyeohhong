@@ -1,16 +1,32 @@
-## Hi there 👋
+ Hi, I'm Eric Yeoh Hong! 👋
 
-<!--
-**ericyeohhong/ericyeohhong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Engineering Student  
+💻 Interested in Embedded Systems and Microcontrollers
 
-Here are some ideas to get you started:
+🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently learning embedded systems and microcontroller programming.
+- Working with STM32F446RE (Nucleo-64).
+- Exploring Bare-Metal Programming using CMSIS.
+- Interested in electronics, hardware and software development.
+
+🛠️ Technical Interests
+
+- C Programming
+- STM32 Microcontrollers
+- ARM Cortex-M4
+- Bare-Metal CMSIS
+- Keil MDK-ARM
+- Git & GitHub
+
+📂 Featured Projects
+
+- **STM32 Bare-Metal CMSIS** — Microprocessor coursework using STM32F446RE.
+
+📫 Connect With Me
+
+- GitHub: [@ericyeohhong](https://github.com/ericyeohhong)
+
+---
+
+⭐ Thanks for visiting my GitHub profile!
